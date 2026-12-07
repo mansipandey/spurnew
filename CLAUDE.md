@@ -21,25 +21,25 @@ as close to Spur's existing look as possible. Send:
 - "Browse your posts" sits far below a tall phone preview
 - The Shopify requirement appears only after clicking "Link products"; without a store there is no way forward
 
-## Current prototype (index.html + assets/)
-Plain HTML, CSS and JS in one file. Open index.html directly.
+## Current build
+Next.js app (see README.md for layout and commands). `reference/prototype.html` is the original prototype.
+- Design: https://www.figma.com/design/tXtVX6vvYebwTNZinK5K6g (9 screens; Channel health has no frame)
 - Setup: intro, add products, pick post or reel, choose products, turn on
-- Tabs: Active posts & reels, Add posts & reels (Instagram, Ads, Recent comments), Reply settings
-  (When to reply, Comment reply, DM message, Channel health)
+- Tabs: Active posts & reels, Add posts & reels, Reply settings
 - Primary: oklch(48.8% .243 264.376). Font: Geist. Radius: .45rem
 
 ## Limits to state honestly
 - Shopify connection is simulated; prices, replies and numbers are sample content
 - "Preview with sample products" is a proposal, not an existing Spur feature
 - Not built: date filter, ad search, ad account picker, DM image upload, staged phone animation
-- Post images are cropped from screenshots and look soft; replace assets/p0-p3.jpg with originals
+- Post images are cropped from screenshots and look soft; replace src/assets/p0-p3.jpg with originals
 
 ## Recording notes
 - Not changing yet: the sidebar structure (only this feature's label changed)
-- Say which tools were really used (this prototype was built in a Claude chat), and give the real time taken
+- Say which tools were really used (prototype built in a Claude chat; Next.js app and Figma file built with Claude Code), and give the real time taken
 
 ## Remaining
-- Create the design link (Figma)
-- Put the code on GitHub and enable Pages. The page shows the account holder's name and workspace number,
-  so decide whether to replace them before making it public
+- Set Figma sharing to "anyone with the link can view"
+- Put the code on GitHub and publish (Pages needs BASE_PATH). The app and Figma file show the account holder's
+  name and workspace number (src/lib/data.ts), so decide whether to replace them first
 - Record the video
