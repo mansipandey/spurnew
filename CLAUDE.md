@@ -40,6 +40,6 @@ Next.js app (see README.md for layout and commands). `reference/prototype.html` 
 
 ## Remaining
 - Set Figma sharing to "anyone with the link can view"
-- Put the code on GitHub and publish (Pages needs BASE_PATH). The app and Figma file show the account holder's
-  name and workspace number (src/lib/data.ts), so decide whether to replace them first
+- Put the code on GitHub and publish (Pages needs BASE_PATH). The app shows the account holder's
+  name (src/lib/data.ts); the workspace number was removed from the code, but the Figma file may still show it
 - Record the video
