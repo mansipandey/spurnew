@@ -23,7 +23,7 @@ as close to Spur's existing look as possible. Send:
 
 ## Current build
 Next.js app (see README.md for layout and commands). `reference/prototype.html` is the original prototype.
-- Design: https://www.figma.com/design/tXtVX6vvYebwTNZinK5K6g (9 screens; Channel health has no frame)
+- Design: https://www.figma.com/design/tXtVX6vvYebwTNZinK5K6g (19 screens with a clickable prototype; no mobile layouts)
 - Setup: intro, add products, pick post or reel, choose products, turn on
 - Tabs: Active posts & reels, Add posts & reels, Reply settings
 - Primary: oklch(48.8% .243 264.376). Font: Geist. Radius: .45rem
